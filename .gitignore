@@ -1,0 +1,16 @@
+node_modules
+.next
+.env*
+*.log
+
+db.json
+campaigns.json
+labels.json
+data/*.json
+backups
+settings.json
+calendar.json
+doctors.json
+roles.json
+segments.json
+users.json
